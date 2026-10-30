@@ -1,0 +1,4 @@
+# Recorded inference runtime. Install on macOS arm64 for real model execution.
+mlx-lm==0.32.2
+mlx==0.32.4
+mlx-metal==0.32.4

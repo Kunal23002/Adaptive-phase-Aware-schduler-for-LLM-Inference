@@ -1,0 +1,331 @@
+{
+  "versions": {
+    "mlx-lm": "0.32.2",
+    "mlx": "0.32.4",
+    "transformers": "5.20.2"
+  },
+  "model": "mlx-community/Llama-3.2-3B-Instruct-4bit",
+  "model_revision": "7f0dc925e0d0afb0322d96f9255cfddf2ba5636e",
+  "chunks": [
+    2048,
+    512,
+    128
+  ],
+  "request_counts": [
+    2,
+    3
+  ],
+  "runs": [
+    {
+      "mode": "n3-chunk2048",
+      "trial": 0,
+      "requests": [
+        {
+          "id": "A",
+          "submitted": 0.0,
+          "first_content": 0.25990912498673424,
+          "completed": 21.6387869999744,
+          "content_events": [
+            0.25990912498673424,
+            0.2954726659809239,
+            0.33054941601585597,
+            0.3654811250162311,
+            0.4012516249786131,
+            0.43697979097487405,
+            0.4743765000021085,
+            0.5108935000025667,
+            0.5480869999737479,
+            0.584215208014939,
+            0.6208516249898821,
+            0.6568689579726197,
+            0.6932323749642819,
+            0.7299003329826519,
+            0.7667479579686187,
+            0.8029995000106283,
+            0.8415602499735542,
+            0.8827458329615183,
+            0.9588939580135047,
+            0.995105208014138,
+            1.029310500016436,
+            16.241293666011188,
+            17.031849958002567,
+            17.144481082970742,
+            17.3188341659843,
+            17.390907540975604,
+            17.45923820801545,
+            17.52714849996846,
+            17.593596624967176,
+            17.662080249981955,
+            17.73303212499013,
+            17.804963124974165,
+            17.87173404096393,
+            17.937582707963884,
+            18.0048034999636,
+            18.072206749988254,
+            18.14002895797603,
+            18.208562374988105,
+            18.280325083003845,
+            18.42947741597891,
+            18.46577712497674,
+            18.503301415999886,
+            18.542410583002493,
+            18.580986290995497,
+            18.617840457998682,
+            18.654667624970898,
+            18.691297625016887,
+            18.728384999965783,
+            18.765448582998943,
+            18.802966249990277,
+            18.84073112497572,
+            18.879740500007756,
+            18.918881124991458,
+            18.957370499963872,
+            18.99522783298744,
+            19.03293633298017,
+            19.070398750016466,
+            19.108058415993582,
+            19.143976457999088,
+            19.180647041008342,
+            19.254348499991465,
+            19.291327000013553,
+            19.32849037501728,
+            19.366282582981512,
+            19.403536583005916,
+            19.440884458017536,
+            19.479350915993564,
+            19.52161649998743,
+            19.558869000000414,
+            19.597632332996,
+            19.638774624967482,
+            19.683508207963314,
+            19.725127707992215,
+            19.768408540985547,
+            19.808252249960788,
+            19.847632207965944,
+            19.88766216597287,
+            19.925369624979794,
+            19.96354629099369,
+            20.000972874986473,
+            20.03895241598366,
+            20.11244654096663,
+            20.15265629097121,
+            20.18919125001412,
+            20.230229625012726,
+            20.267509165976662,
+            20.303217915992718,
+            20.33867187501164,
+            20.374581457988825,
+            20.411265290982556,
+            20.447770875005517,
+            20.484753208002076,
+            20.521005082991906,
+            20.55687695799861,
+            20.59376783296466,
+            20.630541207967326,
+            20.667372083000373,
+            20.704496624995954,
+            20.741105249966495,
+            20.779725999978837,
+            20.819766958011314,
+            20.855823332967702,
+            20.930037999991328,
+            20.966283791000023,
+            21.00277541601099,
+            21.039499790989794,
+            21.077518915990368,
+            21.11481812497368,
+            21.151674124994315,
+            21.188205250015017,
+            21.224799165967852,
+            21.261210915981792,
+            21.298355749982875,
+            21.334675666003022,
+            21.371201624977402,
+            21.407837499980815,
+            21.444631874968763,
+            21.482507665990852,
+            21.519780208007433,
+            21.558111499994993,
+            21.596037665964104,
+            21.638061582983937
+          ],
+          "text": "100 is a challenging number to reach, but I'm up for the task!\n\n1.  **To-do list**: Write down all your tasks and check them off as you complete them.\n2.  **Journaling**: Record your thoughts, feelings, and experiences in a private and reflective space.\n3.  **Brainstorming**: Jot down ideas, concepts, and solutions to problems or challenges.\n4.  **Meeting notes**: Take notes during meetings, conferences, or workshops to stay organized and focused.\n5.  **Travel journal**: Document your travels, adventures, and experiences in a unique and personalized way.\n6",
+          "usage": {
+            "prompt_tokens": 27,
+            "completion_tokens": 128,
+            "total_tokens": 155,
+            "prompt_tokens_details": {
+              "cached_tokens": 1
+            }
+          },
+          "finish_reason": "length",
+          "time_to_first_content_s": 0.25990912498673424,
+          "latency_s": 21.6387869999744
+        },
+        {
+          "id": "B",
+          "submitted": 0.5111639579990879,
+          "first_content": 17.318893749965355,
+          "completed": 18.372289708000608,
+          "content_events": [
+            17.318893749965355,
+            17.391011915984564,
+            17.459382708009798,
+            17.527276540989988,
+            17.593840624962468,
+            17.662769457965624,
+            17.73349795799004,
+            17.80513916601194,
+            17.87185449997196,
+            17.937766540970188,
+            18.00503779097926,
+            18.072415166010614,
+            18.140219374967273,
+            18.209174374991562,
+            18.28069391596364,
+            18.371943166013807
+          ],
+          "text": "Birch is a useful tree. It is a good source of food for many animals",
+          "usage": {
+            "prompt_tokens": 2119,
+            "completion_tokens": 16,
+            "total_tokens": 2135,
+            "prompt_tokens_details": {
+              "cached_tokens": 1
+            }
+          },
+          "finish_reason": "length",
+          "time_to_first_content_s": 16.807729791966267,
+          "latency_s": 17.86112575000152
+        },
+        {
+          "id": "C",
+          "submitted": 0.5116203330107965,
+          "first_content": 17.323133457975928,
+          "completed": 18.375522957998328,
+          "content_events": [
+            17.323133457975928,
+            17.392387665982824,
+            17.460630249988753,
+            17.528581374965142,
+            17.59624454099685,
+            17.667186375008896,
+            17.73923891596496,
+            17.806705833005253,
+            17.873021915962454,
+            17.939330624998547,
+            18.007092457963154,
+            18.07476329099154,
+            18.14280004100874,
+            18.214826458017342,
+            18.286250166012906,
+            18.375407540996093
+          ],
+          "text": "\nAnswer: \nMaple. \nThe word \"maple\" is used",
+          "usage": {
+            "prompt_tokens": 2120,
+            "completion_tokens": 16,
+            "total_tokens": 2136,
+            "prompt_tokens_details": {
+              "cached_tokens": 1
+            }
+          },
+          "finish_reason": "length",
+          "time_to_first_content_s": 16.81151312496513,
+          "latency_s": 17.86390262498753
+        }
+      ],
+      "makespan_s": 21.6387869999744,
+      "total_completion_tokens": 160,
+      "throughput_tokens_s": 7.394129809595579,
+      "response_intervals_overlap": true,
+      "server_command": [
+        "<PROJECT_ROOT>/.venv/bin/python",
+        "-m",
+        "mlx_lm",
+        "server",
+        "--model",
+        "<PROJECT_ROOT>/models/Llama-3.2-3B-Instruct-4bit",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "62196",
+        "--prefill-step-size",
+        "2048"
+      ],
+      "server_log": "<PROJECT_ROOT>/results/chunk-sweep-20261025T001115Z/n3-chunk2048-0.server.log",
+      "request_count": 3,
+      "chunk_size": 2048,
+      "A_gaps": {
+        "median_gap_s": 0.03742658399278298,
+        "max_gap_s": 15.211983165994752,
+        "max_gap_ending_after_B_submission_s": 15.211983165994752,
+        "median_gap_before_B_submission_s": 0.03572816599626094
+      }
+    }
+  ],
+  "arrival": "Newcomers released together after A's eighth nonempty content event; actual timestamps recorded.",
+  "workloads": "Two requests: A plus one ~4200-token newcomer. Three requests: A plus two ~2100-token newcomers. Similar total prompt work, not identical per-request lengths; compare chunk sizes within each cohort.",
+  "controls": "Fresh offline stock server and identical warmup per trial; only prefill-step-size differs within each request-count cohort. Default batch capacities and cache retained. No device profiling or peak-memory measurements.",
+  "order_seed": 259,
+  "pilot_only": true,
+  "summary": [
+    {
+      "request_count": 3,
+      "chunk_size": 2048,
+      "trials": 1,
+      "metrics": {
+        "A_max_gap_s": {
+          "mean": 15.211983165994752,
+          "median": 15.211983165994752,
+          "stdev": null,
+          "min": 15.211983165994752,
+          "max": 15.211983165994752,
+          "values": [
+            15.211983165994752
+          ]
+        },
+        "A_latency_s": {
+          "mean": 21.6387869999744,
+          "median": 21.6387869999744,
+          "stdev": null,
+          "min": 21.6387869999744,
+          "max": 21.6387869999744,
+          "values": [
+            21.6387869999744
+          ]
+        },
+        "newcomer_mean_first_content_s": {
+          "mean": 16.8096214584657,
+          "median": 16.8096214584657,
+          "stdev": null,
+          "min": 16.8096214584657,
+          "max": 16.8096214584657,
+          "values": [
+            16.8096214584657
+          ]
+        },
+        "makespan_s": {
+          "mean": 21.6387869999744,
+          "median": 21.6387869999744,
+          "stdev": null,
+          "min": 21.6387869999744,
+          "max": 21.6387869999744,
+          "values": [
+            21.6387869999744
+          ]
+        },
+        "output_throughput_tokens_s": {
+          "mean": 7.394129809595579,
+          "median": 7.394129809595579,
+          "stdev": null,
+          "min": 7.394129809595579,
+          "max": 7.394129809595579,
+          "values": [
+            7.394129809595579
+          ]
+        }
+      }
+    }
+  ]
+}

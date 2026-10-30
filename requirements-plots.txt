@@ -1,0 +1,2 @@
+# Optional chart generation; not needed for tests or saved-result validation.
+matplotlib>=3.9,<4
